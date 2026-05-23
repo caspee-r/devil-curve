@@ -1,6 +1,6 @@
 # Devil Curve Visualization (Marching Squares)
 
-![demo](input.gif)
+![demo](demo.gif)
 
 ## Overview
 
